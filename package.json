@@ -210,7 +210,7 @@
     "dashdash": "^1.14.1",
     "debug": "^2.6.9",
     "decamelize": "^1.2.0",
-    "decode-uri-component": "^0.2.0",
+    "decode-uri-component": "^0.2.2",
     "decompress": "^4.2.1",
     "decompress-response": "^3.3.0",
     "decompress-tar": "^4.1.1",
