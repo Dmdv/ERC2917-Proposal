@@ -774,7 +774,7 @@
     "ultron": "^1.1.1",
     "unbzip2-stream": "^1.4.3",
     "unc-path-regex": "^0.1.2",
-    "underscore": "^1.9.1",
+    "underscore": "^1.13.8",
     "undertaker": "^1.3.0",
     "undertaker-registry": "^1.0.1",
     "union-value": "^1.0.1",
