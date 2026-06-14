@@ -698,7 +698,7 @@
     "shebang-regex": "^3.0.0",
     "signal-exit": "^3.0.3",
     "simple-concat": "^1.0.1",
-    "simple-get": "^2.8.1",
+    "simple-get": "^2.8.2",
     "slash": "^1.0.0",
     "snapdragon": "^0.8.2",
     "snapdragon-node": "^2.1.1",
