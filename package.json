@@ -537,7 +537,7 @@
     "negotiator": "^0.6.2",
     "next-tick": "^1.0.0",
     "node-addon-api": "^2.0.2",
-    "node-fetch": "^2.6.0",
+    "node-fetch": "^2.6.7",
     "node-gyp-build": "^4.2.3",
     "node-preload": "^0.2.1",
     "normalize-package-data": "^2.5.0",
