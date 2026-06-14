@@ -382,7 +382,7 @@
     "homedir-polyfill": "^1.0.3",
     "hosted-git-info": "^2.8.8",
     "html-escaper": "^2.0.2",
-    "http-cache-semantics": "^4.1.0",
+    "http-cache-semantics": "^4.2.0",
     "http-errors": "^1.7.2",
     "http-https": "^1.0.0",
     "http-signature": "^1.2.0",
