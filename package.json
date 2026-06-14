@@ -50,7 +50,7 @@
     "assert-plus": "^1.0.0",
     "assertion-error": "^1.1.0",
     "assign-symbols": "^1.0.0",
-    "async": "^2.6.3",
+    "async": "^2.6.4",
     "async-done": "^1.3.2",
     "async-each": "^1.0.3",
     "async-eventemitter": "^0.2.4",
