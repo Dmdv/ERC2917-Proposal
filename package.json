@@ -804,7 +804,7 @@
     "vinyl": "^2.2.0",
     "vinyl-fs": "^3.0.3",
     "vinyl-sourcemap": "^1.1.0",
-    "web3": "^1.2.4",
+    "web3": "^4.16.0",
     "web3-bzz": "^1.2.4",
     "web3-core": "^1.2.4",
     "web3-core-helpers": "^1.2.4",
