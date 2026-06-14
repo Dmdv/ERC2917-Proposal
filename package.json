@@ -795,7 +795,7 @@
     "util-deprecate": "^1.0.2",
     "util.promisify": "^1.0.1",
     "utils-merge": "^1.0.1",
-    "uuid": "^3.4.0",
+    "uuid": "^14.0.0",
     "v8flags": "^3.2.0",
     "validate-npm-package-license": "^3.0.4",
     "value-or-function": "^3.0.0",
