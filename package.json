@@ -738,7 +738,7 @@
     "sver-compat": "^1.5.0",
     "swarm-js": "^0.1.39",
     "tape": "^4.13.3",
-    "tar": "^4.4.13",
+    "tar": "^7.5.11",
     "tar-stream": "^1.6.2",
     "test-exclude": "^6.0.0",
     "testrpc": "^0.0.1",
