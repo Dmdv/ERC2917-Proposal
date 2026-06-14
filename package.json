@@ -295,7 +295,7 @@
     "evp_bytestokey": "^1.0.3",
     "expand-brackets": "^2.1.4",
     "expand-tilde": "^2.0.2",
-    "express": "^4.17.1",
+    "express": "^4.22.2",
     "ext": "^1.4.0",
     "extend": "^3.0.2",
     "extend-shallow": "^2.0.1",
