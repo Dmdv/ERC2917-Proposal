@@ -208,7 +208,7 @@
     "crypto-browserify": "^3.12.0",
     "d": "^1.0.1",
     "dashdash": "^1.14.1",
-    "debug": "^2.6.9",
+    "debug": "^4.4.3",
     "decamelize": "^1.2.0",
     "decode-uri-component": "^0.2.0",
     "decompress": "^4.2.1",
