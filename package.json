@@ -693,7 +693,7 @@
     "set-value": "^2.0.1",
     "setimmediate": "^1.0.5",
     "setprototypeof": "^1.1.1",
-    "sha.js": "^2.4.11",
+    "sha.js": "^2.4.12",
     "shebang-command": "^2.0.0",
     "shebang-regex": "^3.0.0",
     "signal-exit": "^3.0.3",
