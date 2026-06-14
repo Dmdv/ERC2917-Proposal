@@ -747,7 +747,7 @@
     "through2-filter": "^3.0.0",
     "time-stamp": "^1.1.0",
     "timed-out": "^4.0.1",
-    "tmp": "^0.0.33",
+    "tmp": "^0.2.6",
     "to-absolute-glob": "^2.0.2",
     "to-buffer": "^1.1.1",
     "to-fast-properties": "^2.0.0",
