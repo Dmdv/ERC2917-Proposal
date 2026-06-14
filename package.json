@@ -512,7 +512,7 @@
     "merge-descriptors": "^1.0.1",
     "merkle-patricia-tree": "^2.3.2",
     "methods": "^1.1.2",
-    "micromatch": "^3.1.10",
+    "micromatch": "^4.0.8",
     "miller-rabin": "^4.0.1",
     "mime": "^1.6.0",
     "mime-db": "^1.44.0",
