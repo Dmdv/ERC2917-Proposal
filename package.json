@@ -347,7 +347,7 @@
     "get-value": "^2.0.6",
     "getpass": "^0.1.7",
     "glob": "^7.1.6",
-    "glob-parent": "^3.1.0",
+    "glob-parent": "^6.0.2",
     "glob-stream": "^6.1.0",
     "glob-watcher": "^5.0.5",
     "global": "^4.3.2",
