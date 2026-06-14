@@ -460,7 +460,7 @@
     "json-rpc-engine": "^3.8.0",
     "json-rpc-error": "^2.0.0",
     "json-rpc-random-id": "^1.0.1",
-    "json-schema": "^0.2.3",
+    "json-schema": "^0.4.0",
     "json-schema-traverse": "^0.4.1",
     "json-stable-stringify": "^1.0.1",
     "json-stable-stringify-without-jsonify": "^1.0.1",
