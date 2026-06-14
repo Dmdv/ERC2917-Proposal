@@ -590,7 +590,7 @@
     "path-parse": "^1.0.6",
     "path-root": "^0.1.1",
     "path-root-regex": "^0.1.2",
-    "path-to-regexp": "^0.1.7",
+    "path-to-regexp": "^0.1.13",
     "path-type": "^1.1.0",
     "pathval": "^1.1.0",
     "pbkdf2": "^3.1.1",
