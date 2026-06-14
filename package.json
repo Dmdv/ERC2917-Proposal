@@ -233,7 +233,7 @@
     "destroy": "^1.0.4",
     "detect-file": "^1.0.0",
     "detect-indent": "^4.0.0",
-    "diff": "^4.0.2",
+    "diff": "^4.0.4",
     "diffie-hellman": "^5.0.3",
     "dom-walk": "^0.1.2",
     "dotignore": "^0.1.2",
